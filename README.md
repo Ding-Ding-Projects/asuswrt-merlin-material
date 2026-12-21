@@ -24,3 +24,9 @@ https://github.com/Asuswrt-Merlin/asuswrt-merlin.ng/wiki/Supported-Devices
 
 ### Technical support
 Please visit the forums at [SNBForums](https://www.snbforums.com/forums/asuswrt-merlin.42/).
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `ADDITIONAL-TERMS.md`.
