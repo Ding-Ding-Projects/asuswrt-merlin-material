@@ -1,5 +1,0 @@
-&pinctrl {
-	pincontroller-functions {
-
-	};
-};

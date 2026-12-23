@@ -1,2 +1,0 @@
-ubus:x:81:81:for ubusd:/var/run/ubus:/bin/sh
-router:x:200:200:static non-root account for the device:/:/bin/sh
